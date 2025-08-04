@@ -1,0 +1,4 @@
+{
+  "ConnectionString" :
+  "Server = .; Database=Hospital ; TrustServerCertificate=True ; Trusted_Connection = True ;"
+}
